@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-11-16T14:52:25.958Z",
+  "generato_il": "2026-11-23T17:28:31.729Z",
   "fonte": {
     "bacheca": "https://studentionline.unipv.it/ListaAppelliOfferta.do",
     "corso_di_studio": {
@@ -9,8 +9,8 @@
     }
   },
   "intervallo": {
-    "da": "2026-11-16",
-    "a": "2027-11-16"
+    "da": "2026-11-23",
+    "a": "2027-11-23"
   },
   "guide": {
     "g-we1ty8o7": {
@@ -2403,14 +2403,14 @@
           {
             "appello": "MALATTIE INFETTIVE",
             "giorno": "2026-12-11",
-            "ora": "14:30",
+            "ora": "09:30",
             "iscrizioniDa": "2026-11-21",
             "iscrizioniA": "2026-12-09",
             "tipo": "Orale",
             "tipoProva": "Prova Finale",
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=9728&app_id=93&cds_id=10045&app_log_id=1",
             "edificio": "Policlinico San Matteo",
-            "aula": "Aula Malattie Infettive"
+            "aula": null
           },
           {
             "appello": "MALATTIE INFETTIVE",
@@ -2422,7 +2422,7 @@
             "tipoProva": "Prova Finale",
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=9728&app_id=94&cds_id=10045&app_log_id=1",
             "edificio": "Policlinico San Matteo",
-            "aula": "Aula Malattie Infettive"
+            "aula": null
           },
           {
             "appello": "MALATTIE INFETTIVE",
@@ -2434,7 +2434,7 @@
             "tipoProva": "Prova Finale",
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=9728&app_id=95&cds_id=10045&app_log_id=1",
             "edificio": "Policlinico San Matteo",
-            "aula": "Aula Malattie Infettive"
+            "aula": null
           },
           {
             "appello": "MALATTIE INFETTIVE",
@@ -2446,7 +2446,7 @@
             "tipoProva": "Prova Finale",
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=9728&app_id=96&cds_id=10045&app_log_id=1",
             "edificio": "Policlinico San Matteo",
-            "aula": "Aula Malattie Infettive"
+            "aula": null
           },
           {
             "appello": "MALATTIE INFETTIVE",
@@ -2458,7 +2458,7 @@
             "tipoProva": "Prova Finale",
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=9728&app_id=97&cds_id=10045&app_log_id=1",
             "edificio": "Policlinico San Matteo",
-            "aula": "Aula Malattie Infettive"
+            "aula": null
           },
           {
             "appello": "MALATTIE INFETTIVE",
@@ -2470,7 +2470,7 @@
             "tipoProva": "Prova Finale",
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=9728&app_id=98&cds_id=10045&app_log_id=1",
             "edificio": "Policlinico San Matteo",
-            "aula": "Aula Malattie Infettive"
+            "aula": null
           },
           {
             "appello": "MALATTIE INFETTIVE",
@@ -2482,7 +2482,7 @@
             "tipoProva": "Prova Finale",
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=9728&app_id=99&cds_id=10045&app_log_id=1",
             "edificio": "Policlinico San Matteo",
-            "aula": "Aula Malattie Infettive"
+            "aula": null
           }
         ]
       },
@@ -2497,6 +2497,18 @@
       },
       "moduli": {
         "m-snews6i7": [
+          {
+            "appello": "MEDICINA DI LABORATORIO",
+            "giorno": "2026-12-16",
+            "ora": "09:30",
+            "iscrizioniDa": "2026-11-26",
+            "iscrizioniA": "2026-12-14",
+            "tipo": "Scritto",
+            "tipoProva": "Prova Finale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10669&app_id=245&cds_id=10045&app_log_id=1",
+            "edificio": "CAMPUS DELLA SALUTE",
+            "aula": "Aula 0.7"
+          },
           {
             "appello": "MEDICINA DI LABORATORIO",
             "giorno": "2027-02-04",
@@ -3447,6 +3459,54 @@
           "tipo": null,
           "tipoProva": "Prova Finale",
           "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12832&app_id=246&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
+        },
+        {
+          "appello": "VERBALIZZAZIONE",
+          "giorno": "2027-02-26",
+          "ora": null,
+          "iscrizioniDa": "2027-02-06",
+          "iscrizioniA": "2027-02-24",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12832&app_id=271&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
+        },
+        {
+          "appello": "VERBALIZZAZIONE",
+          "giorno": "2027-06-30",
+          "ora": null,
+          "iscrizioniDa": "2027-06-10",
+          "iscrizioniA": "2027-06-28",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12832&app_id=272&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
+        },
+        {
+          "appello": "VERBALIZZAZIONE",
+          "giorno": "2027-07-30",
+          "ora": null,
+          "iscrizioniDa": "2027-07-10",
+          "iscrizioniA": "2027-07-28",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12832&app_id=273&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
+        },
+        {
+          "appello": "VERBALIZZAZIONE",
+          "giorno": "2027-09-30",
+          "ora": null,
+          "iscrizioniDa": "2027-09-10",
+          "iscrizioniA": "2027-09-28",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12832&app_id=274&cds_id=10045&app_log_id=1",
           "edificio": null,
           "aula": null
         }
