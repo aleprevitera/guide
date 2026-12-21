@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-15T00:38:40.965Z",
+  "generato_il": "2026-12-21T14:19:33.591Z",
   "fonte": {
     "bacheca": "https://studentionline.unipv.it/ListaAppelliOfferta.do",
     "corso_di_studio": {
@@ -9,8 +9,8 @@
     }
   },
   "intervallo": {
-    "da": "2026-12-15",
-    "a": "2027-12-15"
+    "da": "2026-12-21",
+    "a": "2027-12-21"
   },
   "guide": {
     "g-we1ty8o7": {
@@ -22,18 +22,6 @@
       },
       "moduli": {
         "m-kukjri3a": [
-          {
-            "appello": "ANATOMIA PATOLOGICA",
-            "giorno": "2026-12-17",
-            "ora": "09:00",
-            "iscrizioniDa": "2026-11-27",
-            "iscrizioniA": "2026-12-15",
-            "tipo": "Orale",
-            "tipoProva": "Prova Finale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10616&app_id=81&cds_id=10045&app_log_id=1",
-            "edificio": "CAMPUS DELLA SALUTE",
-            "aula": "Aula 1.6"
-          },
           {
             "appello": "ANATOMIA PATOLOGICA",
             "giorno": "2027-01-20",
@@ -196,30 +184,6 @@
         "m-ke2k2iky": []
       },
       "generale": [
-        {
-          "appello": "CHIRURGIA GENERALE",
-          "giorno": "2026-12-15",
-          "ora": "11:00",
-          "iscrizioniDa": "2026-11-25",
-          "iscrizioniA": "2026-12-13",
-          "tipo": "Orale",
-          "tipoProva": "Prova Parziale",
-          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12831&app_id=416&cds_id=10045&app_log_id=1",
-          "edificio": "CAMPUS DELLA SALUTE",
-          "aula": "Aula 1.5"
-        },
-        {
-          "appello": "VERBALIZZAZIONE",
-          "giorno": "2026-12-16",
-          "ora": null,
-          "iscrizioniDa": "2026-11-26",
-          "iscrizioniA": "2026-12-14",
-          "tipo": null,
-          "tipoProva": "Prova Finale",
-          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12831&app_id=432&cds_id=10045&app_log_id=1",
-          "edificio": null,
-          "aula": null
-        },
         {
           "appello": "CHIRURGIA GENERALE",
           "giorno": "2027-01-19",
@@ -446,21 +410,21 @@
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11747&app_id=317&cds_id=10045&app_log_id=1",
             "edificio": "CAMPUS DELLA SALUTE",
             "aula": "Aula 0.3"
+          },
+          {
+            "appello": "MEDICINA INTERNA A",
+            "giorno": "2027-12-17",
+            "ora": "14:30",
+            "iscrizioniDa": "2027-11-27",
+            "iscrizioniA": "2027-12-15",
+            "tipo": null,
+            "tipoProva": "Prova Parziale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11747&app_id=318&cds_id=10045&app_log_id=1",
+            "edificio": null,
+            "aula": null
           }
         ],
         "m-dtcnzwqx": [
-          {
-            "appello": "MEDICINA DEL TERRITORIO A-L/M-Z",
-            "giorno": "2026-12-18",
-            "ora": "14:00",
-            "iscrizioniDa": "2026-11-28",
-            "iscrizioniA": "2026-12-12",
-            "tipo": "Orale",
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11747&app_id=303&cds_id=10045&app_log_id=1",
-            "edificio": "CAMPUS DELLA SALUTE",
-            "aula": "Aula 1.11"
-          },
           {
             "appello": "MEDICINA DEL TERRITORIO",
             "giorno": "2027-01-25",
@@ -594,6 +558,18 @@
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11747&app_id=323&cds_id=10045&app_log_id=1",
             "edificio": "CAMPUS DELLA SALUTE",
             "aula": "Aula 0.3"
+          },
+          {
+            "appello": "GERIATRIA",
+            "giorno": "2027-12-17",
+            "ora": "08:30",
+            "iscrizioniDa": "2027-11-27",
+            "iscrizioniA": "2027-12-15",
+            "tipo": null,
+            "tipoProva": "Prova Parziale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11747&app_id=324&cds_id=10045&app_log_id=1",
+            "edificio": null,
+            "aula": null
           }
         ]
       },
@@ -608,18 +584,6 @@
       },
       "moduli": {
         "m-mmtit3w0": [
-          {
-            "appello": "MEDICINA URGENZA",
-            "giorno": "2026-12-16",
-            "ora": "14:00",
-            "iscrizioniDa": "2026-11-26",
-            "iscrizioniA": "2026-12-14",
-            "tipo": "Orale",
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11748&app_id=267&cds_id=10045&app_log_id=1",
-            "edificio": "CAMPUS DELLA SALUTE",
-            "aula": "Aula 1.3"
-          },
           {
             "appello": "MEDICINA URGENZA",
             "giorno": "2027-01-21",
@@ -679,21 +643,21 @@
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11748&app_id=291&cds_id=10045&app_log_id=1",
             "edificio": "CAMPUS DELLA SALUTE",
             "aula": "Aula 0.3"
+          },
+          {
+            "appello": "MEDICINA URGENZA",
+            "giorno": "2027-12-17",
+            "ora": "09:00",
+            "iscrizioniDa": "2027-11-27",
+            "iscrizioniA": "2027-12-15",
+            "tipo": null,
+            "tipoProva": "Prova Parziale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11748&app_id=292&cds_id=10045&app_log_id=1",
+            "edificio": null,
+            "aula": null
           }
         ],
         "m-is900itq": [
-          {
-            "appello": "MEDICINA INTERNA",
-            "giorno": "2026-12-16",
-            "ora": "09:00",
-            "iscrizioniDa": "2026-11-26",
-            "iscrizioniA": "2026-12-14",
-            "tipo": "Orale",
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11748&app_id=261&cds_id=10045&app_log_id=1",
-            "edificio": "CAMPUS DELLA SALUTE",
-            "aula": "Aula 1.11"
-          },
           {
             "appello": "MEDICINA INTERNA",
             "giorno": "2027-01-20",
@@ -781,30 +745,6 @@
         ]
       },
       "generale": [
-        {
-          "appello": "VERBALIZZAZIONE",
-          "giorno": "2026-12-17",
-          "ora": null,
-          "iscrizioniDa": "2026-11-27",
-          "iscrizioniA": "2026-12-15",
-          "tipo": null,
-          "tipoProva": "Prova Finale",
-          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11748&app_id=275&cds_id=10045&app_log_id=1",
-          "edificio": null,
-          "aula": null
-        },
-        {
-          "appello": "VERBALIZZAZIONE RIS. LAUREANDI",
-          "giorno": "2026-12-17",
-          "ora": null,
-          "iscrizioniDa": "2026-11-27",
-          "iscrizioniA": "2026-12-15",
-          "tipo": null,
-          "tipoProva": "Prova Finale",
-          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11748&app_id=276&cds_id=10045&app_log_id=1",
-          "edificio": null,
-          "aula": null
-        },
         {
           "appello": "VERBALIZZAZIONE",
           "giorno": "2027-01-22",
@@ -1075,43 +1015,43 @@
         ],
         "m-obz8gkpx": [
           {
-            "appello": "TOSSICOLOGIA A-L e M-Z",
-            "giorno": "2026-12-15",
+            "appello": "TOSSICOLOGIA",
+            "giorno": "2027-01-26",
             "ora": "09:00",
-            "iscrizioniDa": "2026-11-27",
-            "iscrizioniA": "2026-12-13",
+            "iscrizioniDa": "2027-01-06",
+            "iscrizioniA": "2027-01-24",
             "tipo": null,
             "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10667&app_id=405&cds_id=10045&app_log_id=1",
-            "edificio": "Fondazione Salvatore Maugeri",
-            "aula": "Aula Emanuele Capodaglio"
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10667&app_id=451&cds_id=10045&app_log_id=1",
+            "edificio": null,
+            "aula": null
+          },
+          {
+            "appello": "TOSSICOLOGIA",
+            "giorno": "2027-02-03",
+            "ora": "09:00",
+            "iscrizioniDa": "2027-01-14",
+            "iscrizioniA": "2027-02-01",
+            "tipo": null,
+            "tipoProva": "Prova Parziale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10667&app_id=452&cds_id=10045&app_log_id=1",
+            "edificio": null,
+            "aula": null
+          },
+          {
+            "appello": "TOSSICOLOGIA",
+            "giorno": "2027-03-18",
+            "ora": "09:00",
+            "iscrizioniDa": "2027-02-26",
+            "iscrizioniA": "2027-03-16",
+            "tipo": null,
+            "tipoProva": "Prova Parziale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10667&app_id=453&cds_id=10045&app_log_id=1",
+            "edificio": null,
+            "aula": null
           }
         ],
         "m-g59ohk2q": [
-          {
-            "appello": "FARMACOLOGIA 2 A-L",
-            "giorno": "2026-12-15",
-            "ora": "09:00",
-            "iscrizioniDa": "2026-11-25",
-            "iscrizioniA": "2026-12-13",
-            "tipo": "Orale",
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10667&app_id=390&cds_id=10045&app_log_id=1",
-            "edificio": "Golgi Spallanzani - Botta 2",
-            "aula": "Aula B - Farmacologia Clinica"
-          },
-          {
-            "appello": "FARMACOLOGIA 2 M-Z",
-            "giorno": "2026-12-16",
-            "ora": "09:00",
-            "iscrizioniDa": "2026-11-26",
-            "iscrizioniA": "2026-12-14",
-            "tipo": "Orale",
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10667&app_id=391&cds_id=10045&app_log_id=1",
-            "edificio": "Golgi Spallanzani - Botta 2",
-            "aula": "Aula B - Farmacologia Clinica"
-          },
           {
             "appello": "FARMACOLOGIA 2 A-L",
             "giorno": "2027-01-19",
@@ -1255,19 +1195,43 @@
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10667&app_id=433&cds_id=10045&app_log_id=1",
             "edificio": "Golgi Spallanzani - Botta 2",
             "aula": "Aula B"
+          },
+          {
+            "appello": "FARMACOLOGIA 2 A-L",
+            "giorno": "2027-12-16",
+            "ora": "08:30",
+            "iscrizioniDa": "2027-11-26",
+            "iscrizioniA": "2027-12-14",
+            "tipo": null,
+            "tipoProva": "Prova Parziale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10667&app_id=434&cds_id=10045&app_log_id=1",
+            "edificio": "Golgi Spallanzani - Botta 2",
+            "aula": "Aula B"
+          },
+          {
+            "appello": "FARMACOLOGIA 2 M-Z",
+            "giorno": "2027-12-16",
+            "ora": "08:30",
+            "iscrizioniDa": "2027-11-26",
+            "iscrizioniA": "2027-12-14",
+            "tipo": null,
+            "tipoProva": "Prova Parziale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10667&app_id=435&cds_id=10045&app_log_id=1",
+            "edificio": "Golgi Spallanzani - Botta 2",
+            "aula": "Aula B"
           }
         ]
       },
       "generale": [
         {
-          "appello": "VERBALIZZAZIONE",
-          "giorno": "2026-12-18",
+          "appello": "VERBALIZZAZIONE RIS. LAUREANDI",
+          "giorno": "2027-01-22",
           "ora": null,
-          "iscrizioniDa": "2026-11-28",
-          "iscrizioniA": "2026-12-16",
+          "iscrizioniDa": "2027-01-02",
+          "iscrizioniA": "2027-01-20",
           "tipo": null,
           "tipoProva": "Prova Finale",
-          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10667&app_id=413&cds_id=10045&app_log_id=1",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10667&app_id=454&cds_id=10045&app_log_id=1",
           "edificio": null,
           "aula": null
         },
@@ -1354,6 +1318,18 @@
           "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10667&app_id=449&cds_id=10045&app_log_id=1",
           "edificio": null,
           "aula": null
+        },
+        {
+          "appello": "VERBALIZZAZIONE",
+          "giorno": "2027-12-16",
+          "ora": null,
+          "iscrizioniDa": "2027-11-26",
+          "iscrizioniA": "2027-12-14",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10667&app_id=448&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
         }
       ]
     },
@@ -1437,6 +1413,18 @@
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=9754&app_id=267&cds_id=10045&app_log_id=1",
             "edificio": "CAMPUS DELLA SALUTE",
             "aula": "Aula 1.9"
+          },
+          {
+            "appello": "GINECOLOGIA E OSTETRICIA",
+            "giorno": "2027-12-16",
+            "ora": "08:30",
+            "iscrizioniDa": "2027-11-26",
+            "iscrizioniA": "2027-12-14",
+            "tipo": null,
+            "tipoProva": "Prova Parziale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=9754&app_id=268&cds_id=10045&app_log_id=1",
+            "edificio": null,
+            "aula": null
           }
         ],
         "m-ldm3iupg": [
@@ -1511,6 +1499,18 @@
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=9754&app_id=273&cds_id=10045&app_log_id=1",
             "edificio": "CAMPUS DELLA SALUTE",
             "aula": "Aula 0.9"
+          },
+          {
+            "appello": "GENETICA MEDICA",
+            "giorno": "2027-12-16",
+            "ora": "09:00",
+            "iscrizioniDa": "2027-11-26",
+            "iscrizioniA": "2027-12-14",
+            "tipo": null,
+            "tipoProva": "Prova Parziale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=9754&app_id=274&cds_id=10045&app_log_id=1",
+            "edificio": null,
+            "aula": null
           }
         ]
       },
@@ -1586,6 +1586,18 @@
           "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=9754&app_id=281&cds_id=10045&app_log_id=1",
           "edificio": null,
           "aula": null
+        },
+        {
+          "appello": "VERBALIZZAZIONE",
+          "giorno": "2027-12-16",
+          "ora": null,
+          "iscrizioniDa": "2027-11-26",
+          "iscrizioniA": "2027-12-14",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=9754&app_id=282&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
         }
       ]
     },
@@ -1598,18 +1610,6 @@
       },
       "moduli": {
         "m-a12glpvn": [
-          {
-            "appello": "DERMATOLOGIA",
-            "giorno": "2026-12-15",
-            "ora": "14:30",
-            "iscrizioniDa": "2026-11-25",
-            "iscrizioniA": "2026-12-13",
-            "tipo": "Orale",
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11168&app_id=268&cds_id=10045&app_log_id=1",
-            "edificio": "CAMPUS DELLA SALUTE",
-            "aula": "Aula 1.8"
-          },
           {
             "appello": "DERMATOLOGIA",
             "giorno": "2027-01-20",
@@ -1683,35 +1683,9 @@
             "aula": null
           }
         ],
-        "m-r3ai30ir": [
-          {
-            "appello": "CHIRURGIA PLASTICA",
-            "giorno": "2026-12-16",
-            "ora": "15:00",
-            "iscrizioniDa": "2026-11-26",
-            "iscrizioniA": "2026-12-14",
-            "tipo": null,
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11168&app_id=279&cds_id=10045&app_log_id=1",
-            "edificio": null,
-            "aula": null
-          }
-        ]
+        "m-r3ai30ir": []
       },
-      "generale": [
-        {
-          "appello": "VERBALIZZAZIONE",
-          "giorno": "2026-12-18",
-          "ora": null,
-          "iscrizioniDa": "2026-11-28",
-          "iscrizioniA": "2026-12-16",
-          "tipo": null,
-          "tipoProva": "Prova Finale",
-          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11168&app_id=273&cds_id=10045&app_log_id=1",
-          "edificio": null,
-          "aula": null
-        }
-      ]
+      "generale": []
     },
     "g-g65v8vsv": {
       "titolo": "Malattie degli Organi di senso",
@@ -1722,18 +1696,6 @@
       },
       "moduli": {
         "m-ze2xjad6": [
-          {
-            "appello": "OFTALMOLOGIA",
-            "giorno": "2026-12-18",
-            "ora": "09:00",
-            "iscrizioniDa": "2026-11-28",
-            "iscrizioniA": "2026-12-16",
-            "tipo": "Orale",
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11739&app_id=386&cds_id=10045&app_log_id=1",
-            "edificio": "CAMPUS DELLA SALUTE",
-            "aula": "Aula 0.3"
-          },
           {
             "appello": "OFTALMOLOGIA",
             "giorno": "2027-02-05",
@@ -1809,18 +1771,6 @@
         ],
         "m-lcq5czjs": [
           {
-            "appello": "OTORINO-AUDIOLGIA",
-            "giorno": "2026-12-15",
-            "ora": "14:00",
-            "iscrizioniDa": "2026-11-25",
-            "iscrizioniA": "2026-12-13",
-            "tipo": "Orale",
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11739&app_id=402&cds_id=10045&app_log_id=1",
-            "edificio": "Policlinico San Matteo",
-            "aula": "Aula - Clinica Otorino"
-          },
-          {
             "appello": "OTORINO-AUDIOLOGIA",
             "giorno": "2027-01-26",
             "ora": "14:00",
@@ -1894,18 +1844,6 @@
           }
         ],
         "m-j91rrxoo": [
-          {
-            "appello": "ODONTOIATRIA",
-            "giorno": "2026-12-16",
-            "ora": "09:00",
-            "iscrizioniDa": "2026-11-26",
-            "iscrizioniA": "2026-12-14",
-            "tipo": "Scritto",
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11739&app_id=418&cds_id=10045&app_log_id=1",
-            "edificio": "Nuovo Ed. Didattica Cravino",
-            "aula": "Aula ACI Lab"
-          },
           {
             "appello": "ODONTOIATRIA",
             "giorno": "2027-01-21",
@@ -1994,18 +1932,6 @@
         "m-qya7ev2i": [
           {
             "appello": "MAXILLO-FACCIALE",
-            "giorno": "2026-12-16",
-            "ora": "14:00",
-            "iscrizioniDa": "2026-11-26",
-            "iscrizioniA": "2026-12-14",
-            "tipo": "Scritto",
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11739&app_id=409&cds_id=10045&app_log_id=1",
-            "edificio": "CAMPUS DELLA SALUTE",
-            "aula": "Aula 1.5"
-          },
-          {
-            "appello": "MAXILLO-FACCIALE",
             "giorno": "2027-01-20",
             "ora": "14:00",
             "iscrizioniDa": "2026-12-31",
@@ -2090,20 +2016,7 @@
           }
         ]
       },
-      "generale": [
-        {
-          "appello": "VERBALIZZAZIONE",
-          "giorno": "2026-12-18",
-          "ora": null,
-          "iscrizioniDa": "2026-11-28",
-          "iscrizioniA": "2026-12-16",
-          "tipo": null,
-          "tipoProva": "Prova Finale",
-          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11739&app_id=415&cds_id=10045&app_log_id=1",
-          "edificio": null,
-          "aula": null
-        }
-      ]
+      "generale": []
     },
     "g-krp5gsa0": {
       "titolo": "Malattie del Sangue",
@@ -2114,18 +2027,6 @@
       },
       "moduli": {
         "m-v0jgxqro": [
-          {
-            "appello": "MALATTIE SANGUE",
-            "giorno": "2026-12-17",
-            "ora": "08:30",
-            "iscrizioniDa": "2026-11-27",
-            "iscrizioniA": "2026-12-15",
-            "tipo": "Scritto",
-            "tipoProva": "Prova Finale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10671&app_id=101&cds_id=10045&app_log_id=1",
-            "edificio": "CAMPUS DELLA SALUTE",
-            "aula": "Aula 1.5"
-          },
           {
             "appello": "MALATTIE SANGUE",
             "giorno": "2027-01-27",
@@ -2185,6 +2086,18 @@
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10671&app_id=106&cds_id=10045&app_log_id=1",
             "edificio": "CAMPUS DELLA SALUTE",
             "aula": "Aula informatica 0.13"
+          },
+          {
+            "appello": "MALATTIE SANGUE",
+            "giorno": "2027-12-16",
+            "ora": "08:30",
+            "iscrizioniDa": "2027-11-26",
+            "iscrizioniA": "2027-12-14",
+            "tipo": null,
+            "tipoProva": "Prova Finale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10671&app_id=107&cds_id=10045&app_log_id=1",
+            "edificio": null,
+            "aula": null
           }
         ]
       },
@@ -2199,18 +2112,6 @@
       },
       "moduli": {
         "m-r6dtmg80": [
-          {
-            "appello": "ENDOCRINOLOGIA",
-            "giorno": "2026-12-16",
-            "ora": "09:00",
-            "iscrizioniDa": "2026-11-26",
-            "iscrizioniA": "2026-12-14",
-            "tipo": null,
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10672&app_id=285&cds_id=10045&app_log_id=1",
-            "edificio": "CAMPUS DELLA SALUTE",
-            "aula": "Aula 1.7"
-          },
           {
             "appello": "ENDOCRINOLOGIA",
             "giorno": "2027-01-20",
@@ -2299,18 +2200,6 @@
         "m-s11z2uij": [
           {
             "appello": "MALATTIE DEL METABOLISMO",
-            "giorno": "2026-12-16",
-            "ora": "09:00",
-            "iscrizioniDa": "2026-11-26",
-            "iscrizioniA": "2026-12-14",
-            "tipo": null,
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10672&app_id=284&cds_id=10045&app_log_id=1",
-            "edificio": null,
-            "aula": null
-          },
-          {
-            "appello": "MALATTIE DEL METABOLISMO",
             "giorno": "2027-01-20",
             "ora": "09:00",
             "iscrizioniDa": "2026-12-31",
@@ -2397,18 +2286,6 @@
         "m-srbieauq": [
           {
             "appello": "CHIRURGIA ENDOCRINA",
-            "giorno": "2026-12-16",
-            "ora": "16:30",
-            "iscrizioniDa": "2026-11-26",
-            "iscrizioniA": "2026-12-14",
-            "tipo": "Scritto",
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10672&app_id=283&cds_id=10045&app_log_id=1",
-            "edificio": "CAMPUS DELLA SALUTE",
-            "aula": "Aula 1.8"
-          },
-          {
-            "appello": "CHIRURGIA ENDOCRINA",
             "giorno": "2027-01-20",
             "ora": "15:30",
             "iscrizioniDa": "2026-12-31",
@@ -2457,10 +2334,10 @@
           },
           {
             "appello": "CHIRURGIA ENDOCRINA",
-            "giorno": "2027-07-21",
+            "giorno": "2027-07-13",
             "ora": "15:30",
-            "iscrizioniDa": "2027-07-01",
-            "iscrizioniA": "2027-07-19",
+            "iscrizioniDa": "2027-06-23",
+            "iscrizioniA": "2027-07-11",
             "tipo": null,
             "tipoProva": "Prova Parziale",
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10672&app_id=298&cds_id=10045&app_log_id=1",
@@ -2494,18 +2371,6 @@
         ]
       },
       "generale": [
-        {
-          "appello": "VERBALIZZAZIONE",
-          "giorno": "2026-12-18",
-          "ora": null,
-          "iscrizioniDa": "2026-11-28",
-          "iscrizioniA": "2026-12-16",
-          "tipo": null,
-          "tipoProva": "Prova Finale",
-          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10672&app_id=276&cds_id=10045&app_log_id=1",
-          "edificio": null,
-          "aula": null
-        },
         {
           "appello": "VERBALIZZAZIONE",
           "giorno": "2027-01-25",
@@ -2575,6 +2440,18 @@
           "tipo": null,
           "tipoProva": "Prova Finale",
           "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10672&app_id=305&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
+        },
+        {
+          "appello": "VERBALIZZAZIONE",
+          "giorno": "2027-12-20",
+          "ora": null,
+          "iscrizioniDa": "2027-11-30",
+          "iscrizioniA": "2027-12-18",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10672&app_id=306&cds_id=10045&app_log_id=1",
           "edificio": null,
           "aula": null
         }
@@ -2664,6 +2541,18 @@
           "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11166&app_id=180&cds_id=10045&app_log_id=1",
           "edificio": "CAMPUS DELLA SALUTE",
           "aula": "Aula 1.9"
+        },
+        {
+          "appello": "MALATTIE APPARATO DIGERENTE",
+          "giorno": "2027-12-17",
+          "ora": "09:00",
+          "iscrizioniDa": "2027-11-27",
+          "iscrizioniA": "2027-12-15",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11166&app_id=181&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
         }
       ]
     },
@@ -2747,6 +2636,18 @@
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=9728&app_id=99&cds_id=10045&app_log_id=1",
             "edificio": "Policlinico San Matteo",
             "aula": null
+          },
+          {
+            "appello": "MALATTIE INFETTIVE",
+            "giorno": "2027-12-16",
+            "ora": "14:30",
+            "iscrizioniDa": "2027-11-26",
+            "iscrizioniA": "2027-12-14",
+            "tipo": null,
+            "tipoProva": "Prova Finale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=9728&app_id=100&cds_id=10045&app_log_id=1",
+            "edificio": "Policlinico San Matteo",
+            "aula": null
           }
         ]
       },
@@ -2761,18 +2662,6 @@
       },
       "moduli": {
         "m-snews6i7": [
-          {
-            "appello": "MEDICINA DI LABORATORIO",
-            "giorno": "2026-12-16",
-            "ora": "09:30",
-            "iscrizioniDa": "2026-11-26",
-            "iscrizioniA": "2026-12-14",
-            "tipo": "Scritto",
-            "tipoProva": "Prova Finale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10669&app_id=245&cds_id=10045&app_log_id=1",
-            "edificio": "CAMPUS DELLA SALUTE",
-            "aula": "Aula 0.7"
-          },
           {
             "appello": "MEDICINA DI LABORATORIO",
             "giorno": "2027-02-04",
@@ -2920,18 +2809,6 @@
           }
         ],
         "m-kfhcmrwh": [
-          {
-            "appello": "MEDICINA DEL LAVORO",
-            "giorno": "2026-12-15",
-            "ora": "16:30",
-            "iscrizioniDa": "2026-11-25",
-            "iscrizioniA": "2026-12-13",
-            "tipo": "Scritto",
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12828&app_id=457&cds_id=10045&app_log_id=1",
-            "edificio": "CAMPUS DELLA SALUTE",
-            "aula": "Aula 1.5"
-          },
           {
             "appello": "MEDICINA DEL LAVORO",
             "giorno": "2027-01-19",
@@ -3137,21 +3014,21 @@
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12828&app_id=492&cds_id=10045&app_log_id=1",
             "edificio": null,
             "aula": null
+          },
+          {
+            "appello": "BIOETICA",
+            "giorno": "2027-12-17",
+            "ora": "13:30",
+            "iscrizioniDa": "2027-11-27",
+            "iscrizioniA": "2027-12-15",
+            "tipo": null,
+            "tipoProva": "Prova Parziale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12828&app_id=528&cds_id=10045&app_log_id=1",
+            "edificio": null,
+            "aula": null
           }
         ],
         "m-iptxage9": [
-          {
-            "appello": "ORGANIZZAZIONE SANITARIA",
-            "giorno": "2026-12-17",
-            "ora": "14:00",
-            "iscrizioniDa": "2026-11-27",
-            "iscrizioniA": "2026-12-15",
-            "tipo": "Orale",
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12828&app_id=469&cds_id=10045&app_log_id=1",
-            "edificio": "CAMPUS DELLA SALUTE",
-            "aula": "Aula 1.9"
-          },
           {
             "appello": "ORGANIZZAZIONE SANITARIA",
             "giorno": "2027-01-20",
@@ -3211,21 +3088,21 @@
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12828&app_id=521&cds_id=10045&app_log_id=1",
             "edificio": "CAMPUS DELLA SALUTE",
             "aula": "Aula 0.3"
+          },
+          {
+            "appello": "ORGANIZZAZIONE SANITARIA",
+            "giorno": "2027-12-16",
+            "ora": "14:00",
+            "iscrizioniDa": "2027-11-26",
+            "iscrizioniA": "2027-12-14",
+            "tipo": null,
+            "tipoProva": "Prova Parziale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12828&app_id=522&cds_id=10045&app_log_id=1",
+            "edificio": null,
+            "aula": null
           }
         ],
         "m-cdt6q6du": [
-          {
-            "appello": "IGIENE AMBIENTALE",
-            "giorno": "2026-12-17",
-            "ora": "14:00",
-            "iscrizioniDa": "2026-11-27",
-            "iscrizioniA": "2026-12-15",
-            "tipo": "Orale",
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12828&app_id=463&cds_id=10045&app_log_id=1",
-            "edificio": "CAMPUS DELLA SALUTE",
-            "aula": "Aula 1.9"
-          },
           {
             "appello": "IGIENE AMBIENTALE",
             "giorno": "2027-01-20",
@@ -3285,34 +3162,22 @@
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12828&app_id=509&cds_id=10045&app_log_id=1",
             "edificio": "CAMPUS DELLA SALUTE",
             "aula": "Aula 0.3"
+          },
+          {
+            "appello": "IGIENE AMBIENTALE",
+            "giorno": "2027-12-16",
+            "ora": "14:00",
+            "iscrizioniDa": "2027-11-26",
+            "iscrizioniA": "2027-12-14",
+            "tipo": null,
+            "tipoProva": "Prova Parziale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12828&app_id=510&cds_id=10045&app_log_id=1",
+            "edificio": null,
+            "aula": null
           }
         ]
       },
       "generale": [
-        {
-          "appello": "VERBALIZZAZIONE",
-          "giorno": "2026-12-15",
-          "ora": null,
-          "iscrizioniDa": "2026-11-25",
-          "iscrizioniA": "2026-12-13",
-          "tipo": null,
-          "tipoProva": "Prova Finale",
-          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12828&app_id=484&cds_id=10045&app_log_id=1",
-          "edificio": null,
-          "aula": null
-        },
-        {
-          "appello": "VERBALIZZAZIONE RIS. LAUREANDI",
-          "giorno": "2026-12-15",
-          "ora": null,
-          "iscrizioniDa": "2026-11-25",
-          "iscrizioniA": "2026-12-13",
-          "tipo": null,
-          "tipoProva": "Prova Finale",
-          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12828&app_id=485&cds_id=10045&app_log_id=1",
-          "edificio": null,
-          "aula": null
-        },
         {
           "appello": "SALUTE PUBBLICA",
           "giorno": "2027-01-20",
@@ -3326,6 +3191,30 @@
           "aula": "Aula 0.7"
         },
         {
+          "appello": "VERBALIZZAZIONE RIS. LAUREANDI",
+          "giorno": "2027-01-22",
+          "ora": null,
+          "iscrizioniDa": "2027-01-02",
+          "iscrizioniA": "2027-01-20",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12828&app_id=530&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
+        },
+        {
+          "appello": "VERBALIZZAZIONE",
+          "giorno": "2027-01-26",
+          "ora": null,
+          "iscrizioniDa": "2027-01-06",
+          "iscrizioniA": "2027-01-24",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12828&app_id=531&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
+        },
+        {
           "appello": "SALUTE PUBBLICA",
           "giorno": "2027-02-24",
           "ora": "14:00",
@@ -3336,6 +3225,18 @@
           "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12828&app_id=512&cds_id=10045&app_log_id=1",
           "edificio": "CAMPUS DELLA SALUTE",
           "aula": "Aula 0.7"
+        },
+        {
+          "appello": "VERBALIZZAZIONE",
+          "giorno": "2027-03-04",
+          "ora": null,
+          "iscrizioniDa": "2027-02-12",
+          "iscrizioniA": "2027-03-02",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12828&app_id=532&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
         },
         {
           "appello": "SALUTE PUBBLICA",
@@ -3384,6 +3285,18 @@
           "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12828&app_id=515&cds_id=10045&app_log_id=1",
           "edificio": "CAMPUS DELLA SALUTE",
           "aula": "Aula 0.3"
+        },
+        {
+          "appello": "SALUTE PUBBLICA",
+          "giorno": "2027-12-16",
+          "ora": "14:00",
+          "iscrizioniDa": "2027-11-26",
+          "iscrizioniA": "2027-12-14",
+          "tipo": null,
+          "tipoProva": "Prova Parziale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12828&app_id=516&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
         }
       ]
     },
@@ -3396,18 +3309,6 @@
       },
       "moduli": {
         "m-2f7qtr59": [
-          {
-            "appello": "VERBALIZZAZIONE",
-            "giorno": "2026-12-16",
-            "ora": null,
-            "iscrizioniDa": "2026-11-26",
-            "iscrizioniA": "2026-12-14",
-            "tipo": null,
-            "tipoProva": "Prova Finale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=9163&app_id=209&cds_id=10045&app_log_id=1",
-            "edificio": null,
-            "aula": null
-          },
           {
             "appello": "MICROBIOLOGIA-SCRITTO",
             "giorno": "2027-01-18",
@@ -3591,18 +3492,6 @@
         "m-4ewf06rv": [
           {
             "appello": "ONCOLOGIA",
-            "giorno": "2026-12-15",
-            "ora": "09:00",
-            "iscrizioniDa": "2026-11-25",
-            "iscrizioniA": "2026-12-13",
-            "tipo": null,
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12832&app_id=253&cds_id=10045&app_log_id=1",
-            "edificio": "CAMPUS DELLA SALUTE",
-            "aula": "Aula 1.11"
-          },
-          {
-            "appello": "ONCOLOGIA",
             "giorno": "2027-01-19",
             "ora": "14:00",
             "iscrizioniDa": "2026-12-30",
@@ -3675,18 +3564,6 @@
           }
         ],
         "m-t588av4v": [
-          {
-            "appello": "RX-NEURORX-RT",
-            "giorno": "2026-12-18",
-            "ora": "10:30",
-            "iscrizioniDa": "2026-11-28",
-            "iscrizioniA": "2026-12-16",
-            "tipo": "Scritto",
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12832&app_id=255&cds_id=10045&app_log_id=1",
-            "edificio": "Matematica",
-            "aula": "Laboratorio Informatico"
-          },
           {
             "appello": "RX-NEURORX-RT",
             "giorno": "2027-01-25",
@@ -3763,18 +3640,6 @@
       },
       "generale": [
         {
-          "appello": "VERBALIZZAZIONI",
-          "giorno": "2026-12-18",
-          "ora": null,
-          "iscrizioniDa": "2026-11-28",
-          "iscrizioniA": "2026-12-16",
-          "tipo": null,
-          "tipoProva": "Prova Finale",
-          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=12832&app_id=246&cds_id=10045&app_log_id=1",
-          "edificio": null,
-          "aula": null
-        },
-        {
           "appello": "VERBALIZZAZIONE",
           "giorno": "2027-02-26",
           "ora": null,
@@ -3837,18 +3702,6 @@
         "m-fwggjwzc": []
       },
       "generale": [
-        {
-          "appello": "PATOLOGIA GENERALE",
-          "giorno": "2026-12-15",
-          "ora": "09:30",
-          "iscrizioniDa": "2026-11-25",
-          "iscrizioniA": "2026-12-10",
-          "tipo": "Scritto e orale",
-          "tipoProva": "Prova Finale",
-          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10675&app_id=109&cds_id=10045&app_log_id=1",
-          "edificio": "CAMPUS DELLA SALUTE",
-          "aula": "Aula informatica 0.13"
-        },
         {
           "appello": "PATOLOGIA GENERALE",
           "giorno": "2027-01-19",
@@ -4118,18 +3971,6 @@
         "m-8q5v2laa": [
           {
             "appello": "NEUROLOGIA",
-            "giorno": "2026-12-17",
-            "ora": "14:00",
-            "iscrizioniDa": "2026-11-27",
-            "iscrizioniA": "2026-12-15",
-            "tipo": null,
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11236&app_id=176&cds_id=10045&app_log_id=1",
-            "edificio": "Fondazione Casimiro Mondino",
-            "aula": "Aula Berlucchi"
-          },
-          {
-            "appello": "NEUROLOGIA",
             "giorno": "2027-01-18",
             "ora": "09:00",
             "iscrizioniDa": "2026-12-29",
@@ -4214,18 +4055,6 @@
           }
         ],
         "m-4jygklkp": [
-          {
-            "appello": "NEUROCHIRURGIA",
-            "giorno": "2026-12-17",
-            "ora": "14:00",
-            "iscrizioniDa": "2026-11-27",
-            "iscrizioniA": "2026-12-15",
-            "tipo": null,
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11236&app_id=169&cds_id=10045&app_log_id=1",
-            "edificio": "Fondazione Casimiro Mondino",
-            "aula": "Aula Berlucchi"
-          },
           {
             "appello": "NEUROCHIRURGIA",
             "giorno": "2027-01-18",
@@ -4313,18 +4142,6 @@
         ]
       },
       "generale": [
-        {
-          "appello": "VERBALIZZAZIONE",
-          "giorno": "2026-12-17",
-          "ora": null,
-          "iscrizioniDa": "2026-11-27",
-          "iscrizioniA": "2026-12-15",
-          "tipo": null,
-          "tipoProva": "Prova Finale",
-          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11236&app_id=183&cds_id=10045&app_log_id=1",
-          "edificio": null,
-          "aula": null
-        },
         {
           "appello": "VERBALIZZAZIONE",
           "giorno": "2027-01-25",
@@ -4432,18 +4249,6 @@
       },
       "moduli": {
         "m-vna9dmvw": [
-          {
-            "appello": "SEMEIOTICA MEDICA",
-            "giorno": "2026-12-15",
-            "ora": "14:00",
-            "iscrizioniDa": "2026-11-25",
-            "iscrizioniA": "2026-12-13",
-            "tipo": null,
-            "tipoProva": "Prova Parziale",
-            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10668&app_id=257&cds_id=10045&app_log_id=1",
-            "edificio": "CAMPUS DELLA SALUTE",
-            "aula": "Aula 0.6"
-          },
           {
             "appello": "SEMEIOTICA MEDICA",
             "giorno": "2027-02-02",
@@ -4577,6 +4382,18 @@
             "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10668&app_id=283&cds_id=10045&app_log_id=1",
             "edificio": "CAMPUS DELLA SALUTE",
             "aula": "Aula informatica 0.13"
+          },
+          {
+            "appello": "SEMEIOTICA STRUMENTALE",
+            "giorno": "2027-12-17",
+            "ora": "14:00",
+            "iscrizioniDa": "2027-11-27",
+            "iscrizioniA": "2027-12-15",
+            "tipo": null,
+            "tipoProva": "Prova Parziale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10668&app_id=284&cds_id=10045&app_log_id=1",
+            "edificio": null,
+            "aula": null
           }
         ],
         "m-rug9bioa": [
@@ -4656,30 +4473,6 @@
       },
       "generale": [
         {
-          "appello": "SEMEIOTICA STRUM. RIS COORTI PRECEDENTI",
-          "giorno": "2026-12-18",
-          "ora": "08:30",
-          "iscrizioniDa": "2026-11-28",
-          "iscrizioniA": "2026-12-16",
-          "tipo": null,
-          "tipoProva": "Prova Parziale",
-          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10668&app_id=251&cds_id=10045&app_log_id=1",
-          "edificio": "Matematica",
-          "aula": "Laboratorio Informatico"
-        },
-        {
-          "appello": "VERBALIZZAZIONE",
-          "giorno": "2026-12-18",
-          "ora": null,
-          "iscrizioniDa": "2026-11-28",
-          "iscrizioniA": "2026-12-16",
-          "tipo": null,
-          "tipoProva": "Prova Finale",
-          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10668&app_id=265&cds_id=10045&app_log_id=1",
-          "edificio": null,
-          "aula": null
-        },
-        {
           "appello": "VERBALIZZAZIONE",
           "giorno": "2027-02-16",
           "ora": null,
@@ -4736,6 +4529,18 @@
           "tipo": null,
           "tipoProva": "Prova Finale",
           "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10668&app_id=295&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
+        },
+        {
+          "appello": "VERBALIZZAZIONE",
+          "giorno": "2027-12-17",
+          "ora": null,
+          "iscrizioniDa": "2027-11-27",
+          "iscrizioniA": "2027-12-15",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=10668&app_id=296&cds_id=10045&app_log_id=1",
           "edificio": null,
           "aula": null
         }
