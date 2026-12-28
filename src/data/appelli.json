@@ -1,5 +1,5 @@
 {
-  "generato_il": "2026-12-21T14:19:33.591Z",
+  "generato_il": "2026-12-28T15:41:23.315Z",
   "fonte": {
     "bacheca": "https://studentionline.unipv.it/ListaAppelliOfferta.do",
     "corso_di_studio": {
@@ -9,8 +9,8 @@
     }
   },
   "intervallo": {
-    "da": "2026-12-21",
-    "a": "2027-12-21"
+    "da": "2026-12-28",
+    "a": "2027-12-28"
   },
   "guide": {
     "g-we1ty8o7": {
@@ -814,6 +814,18 @@
           "tipo": null,
           "tipoProva": "Prova Finale",
           "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11748&app_id=298&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
+        },
+        {
+          "appello": "VERBALIZZAZIONE",
+          "giorno": "2027-12-23",
+          "ora": null,
+          "iscrizioniDa": "2027-12-03",
+          "iscrizioniA": "2027-12-21",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11748&app_id=299&cds_id=10045&app_log_id=1",
           "edificio": null,
           "aula": null
         }
@@ -1683,9 +1695,155 @@
             "aula": null
           }
         ],
-        "m-r3ai30ir": []
+        "m-r3ai30ir": [
+          {
+            "appello": "CHIRURGIA PLASTICA",
+            "giorno": "2027-01-27",
+            "ora": "15:00",
+            "iscrizioniDa": "2027-01-07",
+            "iscrizioniA": "2027-01-25",
+            "tipo": null,
+            "tipoProva": "Prova Parziale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11168&app_id=291&cds_id=10045&app_log_id=1",
+            "edificio": null,
+            "aula": null
+          },
+          {
+            "appello": "CHIRURGIA PLASTICA",
+            "giorno": "2027-02-24",
+            "ora": "15:00",
+            "iscrizioniDa": "2027-02-04",
+            "iscrizioniA": "2027-02-22",
+            "tipo": null,
+            "tipoProva": "Prova Parziale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11168&app_id=292&cds_id=10045&app_log_id=1",
+            "edificio": null,
+            "aula": null
+          },
+          {
+            "appello": "CHIRURGIA PLASTICA",
+            "giorno": "2027-06-09",
+            "ora": "15:00",
+            "iscrizioniDa": "2027-05-20",
+            "iscrizioniA": "2027-06-07",
+            "tipo": null,
+            "tipoProva": "Prova Parziale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11168&app_id=293&cds_id=10045&app_log_id=1",
+            "edificio": null,
+            "aula": null
+          },
+          {
+            "appello": "CHIRURGIA PLASTICA",
+            "giorno": "2027-07-21",
+            "ora": "15:00",
+            "iscrizioniDa": "2027-07-01",
+            "iscrizioniA": "2027-07-19",
+            "tipo": null,
+            "tipoProva": "Prova Parziale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11168&app_id=294&cds_id=10045&app_log_id=1",
+            "edificio": null,
+            "aula": null
+          },
+          {
+            "appello": "CHIRURGIA PLASTICA",
+            "giorno": "2027-09-08",
+            "ora": "15:00",
+            "iscrizioniDa": "2027-08-19",
+            "iscrizioniA": "2027-09-06",
+            "tipo": null,
+            "tipoProva": "Prova Parziale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11168&app_id=295&cds_id=10045&app_log_id=1",
+            "edificio": null,
+            "aula": null
+          },
+          {
+            "appello": "CHIRURGIA PLASTICA",
+            "giorno": "2027-12-15",
+            "ora": "15:00",
+            "iscrizioniDa": "2027-11-25",
+            "iscrizioniA": "2027-12-13",
+            "tipo": null,
+            "tipoProva": "Prova Parziale",
+            "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11168&app_id=296&cds_id=10045&app_log_id=1",
+            "edificio": null,
+            "aula": null
+          }
+        ]
       },
-      "generale": []
+      "generale": [
+        {
+          "appello": "VERBALIZZAZIONE",
+          "giorno": "2027-01-28",
+          "ora": null,
+          "iscrizioniDa": "2027-01-08",
+          "iscrizioniA": "2027-01-26",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11168&app_id=297&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
+        },
+        {
+          "appello": "VERBALIZZAZIONE",
+          "giorno": "2027-02-28",
+          "ora": null,
+          "iscrizioniDa": "2027-02-08",
+          "iscrizioniA": "2027-02-26",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11168&app_id=298&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
+        },
+        {
+          "appello": "VERBALIZZAZIONE",
+          "giorno": "2027-06-30",
+          "ora": null,
+          "iscrizioniDa": "2027-06-10",
+          "iscrizioniA": "2027-06-28",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11168&app_id=299&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
+        },
+        {
+          "appello": "VERBALIZZAZIONE",
+          "giorno": "2027-07-30",
+          "ora": null,
+          "iscrizioniDa": "2027-07-10",
+          "iscrizioniA": "2027-07-28",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11168&app_id=300&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
+        },
+        {
+          "appello": "VERBALIZZAZIONE",
+          "giorno": "2027-09-30",
+          "ora": null,
+          "iscrizioniDa": "2027-09-10",
+          "iscrizioniA": "2027-09-28",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11168&app_id=301&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
+        },
+        {
+          "appello": "VERBALIZZAZIONE",
+          "giorno": "2027-12-17",
+          "ora": null,
+          "iscrizioniDa": "2027-11-27",
+          "iscrizioniA": "2027-12-15",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11168&app_id=302&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
+        }
+      ]
     },
     "g-g65v8vsv": {
       "titolo": "Malattie degli Organi di senso",
@@ -4235,6 +4393,18 @@
           "tipo": null,
           "tipoProva": "Prova Finale",
           "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11236&app_id=202&cds_id=10045&app_log_id=1",
+          "edificio": null,
+          "aula": null
+        },
+        {
+          "appello": "VERBALIZZAZIONE",
+          "giorno": "2027-12-23",
+          "ora": null,
+          "iscrizioniDa": "2027-12-03",
+          "iscrizioniA": "2027-12-21",
+          "tipo": null,
+          "tipoProva": "Prova Finale",
+          "url": "https://studentionline.unipv.it/DettaglioTurnoOfferta.do?ad_id=11236&app_id=203&cds_id=10045&app_log_id=1",
           "edificio": null,
           "aula": null
         }
